@@ -49,10 +49,11 @@ export default function HomePage() {
 
               <p className="max-w-xl text-base leading-relaxed text-slate-600 sm:text-[17px]">
                 <strong className="font-semibold text-slate-900">AMDIYA</strong>{" "}
-                menghadirkan perangkat lunak keuangan cloud, rekayasa &amp; konsultasi
-                arsitektur Sistem Informasi Akuntansi (SIA), serta edukasi kecerdasan
-                buatan terapan bagi bisnis kuliner (F&amp;B), UMKM, koperasi syariah,
-                yayasan pendidikan, masjid, dan perguruan tinggi di Indonesia.
+                menghadirkan perangkat lunak keuangan terapan, rekayasa &amp;
+                konsultasi arsitektur Sistem Informasi Akuntansi (SIA), serta
+                edukasi kecerdasan buatan bagi bisnis kuliner (F&amp;B),
+                perusahaan properti, UMKM, koperasi syariah, yayasan pendidikan,
+                masjid, dan perguruan tinggi di Indonesia.
               </p>
 
               <div className="flex flex-wrap items-center gap-3.5 pt-2">
@@ -165,9 +166,10 @@ export default function HomePage() {
                   AMDIYA Systems
                 </h3>
                 <p className="mt-2 max-w-xl text-sm leading-relaxed text-slate-600 sm:text-[15px]">
-                  Penerbitan perangkat lunak keuangan siap pakai (SaaS) dan rekayasa
-                  Sistem Informasi Akuntansi (SIA) berbasis cloud yang dirancang akurat
-                  serta tertib akad sejak baris kode pertama.
+                  Penerbitan perangkat lunak bisnis siap pakai dan rekayasa Sistem
+                  Informasi Akuntansi (SIA) berbasis web yang dirancang ringkas,
+                  akurat, serta tertib pengendalian internal sejak baris kode
+                  pertama.
                 </p>
 
                 {/* Product Cards Mini Grid inside Bento */}
@@ -187,11 +189,11 @@ export default function HomePage() {
                   <div className="rounded-2xl border border-slate-200/90 bg-white p-4 shadow-2xs">
                     <div className="text-xs font-bold text-sky-700">Proyeksi-ERP</div>
                     <div className="mt-1 text-sm font-bold text-slate-900">
-                      ERP &amp; Proyeksi Kas
+                      Simple ERP Properti
                     </div>
                     <p className="mt-1.5 text-xs leading-relaxed text-slate-500">
-                      Integrasi modul operasional, penganggaran, buku besar, &amp;
-                      proyeksi keuangan organisasi.
+                      RAB/RAP, pengadaan gudang, CRM unit, <em>job costing</em>, &amp;
+                      proyeksi kas perusahaan properti.
                     </p>
                   </div>
                   <div className="rounded-2xl border border-slate-200/90 bg-white p-4 shadow-2xs">
@@ -624,8 +626,8 @@ export default function HomePage() {
                 </h2>
                 <p className="text-sm leading-relaxed text-emerald-100/85 sm:text-base">
                   Hubungi tim PT Amdiya Digital Indonesia untuk demo BerkahFin F&amp;B
-                  &amp; Proyeksi-ERP, permintaan proposal konsultasi SIA, maupun kerja
-                  sama workshop akademik.
+                  (kuliner) &amp; Proyeksi-ERP (Simple ERP properti), permintaan
+                  proposal konsultasi SIA, maupun kerja sama workshop akademik.
                 </p>
               </div>
               <div className="flex flex-wrap gap-3">

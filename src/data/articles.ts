@@ -82,7 +82,7 @@ export const ARTICLES: Article[] = [
     authorRole: "Founder & Direktur Utama AMDIYA • Anggota Aktif IAI",
     highlights: [
       "Pemisahan tegas antara Aset Neto Tanpa Pembatasan dan Dengan Pembatasan sesuai ISAK 335",
-      "Penomoran akun 4–6 digit yang kompatibel dengan otomasi Proyeksi-ERP dan Business Intelligence",
+      "Penomoran akun 4–6 digit yang kompatibel dengan Custom SIA dan dashboard Business Intelligence",
       "Jejak audit (audit trail) per akad untuk mencegah percampuran dana amanah dan operasional",
     ],
     sections: [
@@ -94,9 +94,9 @@ export const ARTICLES: Article[] = [
         ],
       },
       {
-        heading: "Prinsip Kodefikasi Multi-Dimensi pada Proyeksi-ERP & AMDIYA Advisory",
+        heading: "Prinsip Kodefikasi Multi-Dimensi pada Custom SIA & AMDIYA Advisory",
         paragraphs: [
-          "Pendekatan arsitektur SIA di Proyeksi-ERP dan AMDIYA Advisory memisahkan dimensi Akun Utama (Natural Account) dari dimensi Dana/Akad (Fund & Contract Tagging). Dengan struktur ini, staf keuangan tetap mudah menginput transaksi harian, namun laporan posisi keuangan otomatis terpilah sesuai standar audit.",
+          "Pendekatan arsitektur SIA di AMDIYA Standards & Advisory memisahkan dimensi Akun Utama (Natural Account) dari dimensi Dana/Akad (Fund & Contract Tagging). Dengan struktur ini, staf keuangan tetap mudah menginput transaksi harian, namun laporan posisi keuangan otomatis terpilah sesuai standar audit.",
         ],
         codeSnippet: {
           label: "Contoh Struktur Kode Akun Standar AMDIYA (6-Digit)",

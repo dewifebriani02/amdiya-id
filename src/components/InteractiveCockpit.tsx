@@ -4,7 +4,7 @@ import React, { useState } from "react";
 import {
   CheckCircle2,
   Sparkles,
-  Layers,
+  Building2,
   UtensilsCrossed,
   Bot,
   ShieldCheck,
@@ -75,7 +75,7 @@ export function InteractiveCockpit() {
                   : "text-slate-600 hover:text-slate-900"
               }`}
             >
-              <Layers className="h-3.5 w-3.5" />
+              <Building2 className="h-3.5 w-3.5" />
               <span>Proyeksi-ERP</span>
             </button>
             <button
@@ -212,15 +212,15 @@ export function InteractiveCockpit() {
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <div>
                   <span className="text-[11px] font-bold tracking-wider text-sky-800 uppercase">
-                    Proyeksi-ERP &bull; Multi-Entitas &amp; Forecasting
+                    Proyeksi-ERP &bull; Simple ERP Perusahaan Properti
                   </span>
                   <h3 className="text-base font-bold text-slate-900">
-                    Buku Besar, Pemisahan Dana (ISAK 335 &amp; PSAK Syariah) &amp; Proyeksi Kas
+                    Kontrol RAB/RAP, Pengadaan Proyek, CRM Unit &amp; Job Costing
                   </h3>
                 </div>
                 <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-[11.5px] font-semibold text-emerald-800">
                   <CheckCircle2 className="h-3.5 w-3.5 text-emerald-600" />
-                  Neraca Seimbang
+                  RAB vs Aktual Terkendali
                 </span>
               </div>
 
@@ -228,93 +228,93 @@ export function InteractiveCockpit() {
               <div className="grid grid-cols-3 gap-3">
                 <div className="rounded-2xl border border-slate-200/80 bg-slate-50/70 p-3">
                   <span className="text-[11px] font-medium text-slate-500">
-                    Kas Operasional
+                    Nilai Proyek &amp; Unit
                   </span>
                   <p className="mt-1 font-mono-code text-sm font-bold text-slate-900">
-                    Rp 148,5 Jt
+                    Rp 4,85 M
                   </p>
                 </div>
                 <div className="rounded-2xl border border-emerald-200/70 bg-emerald-50/50 p-3">
                   <span className="text-[11px] font-medium text-emerald-800">
-                    Dana Terikat (ISAK 335)
+                    Serapan Job Costing
                   </span>
                   <p className="mt-1 font-mono-code text-sm font-bold text-[#062820]">
-                    Rp 312,0 Jt
+                    78,4% RAP
                   </p>
                 </div>
                 <div className="rounded-2xl border border-sky-200/70 bg-sky-50/50 p-3">
                   <span className="text-[11px] font-medium text-sky-900">
-                    Proyeksi Kas Q2
+                    Proyeksi Kas Termin
                   </span>
                   <p className="mt-1 font-mono-code text-sm font-bold text-sky-900">
-                    +18,4% Surplus
+                    +Rp 640 Jt
                   </p>
                 </div>
               </div>
 
-              {/* Ledger Table */}
+              {/* Property ERP Module Activity Table */}
               <div className="overflow-hidden rounded-2xl border border-slate-200/90">
                 <div className="grid grid-cols-12 bg-slate-50 px-3.5 py-2 text-[11px] font-bold tracking-wide text-slate-500 uppercase">
-                  <div className="col-span-3">Kode COA</div>
-                  <div className="col-span-5">Akun &amp; Klasifikasi Akad</div>
-                  <div className="col-span-2 text-right">Debit</div>
-                  <div className="col-span-2 text-right">Kredit</div>
+                  <div className="col-span-3">Modul</div>
+                  <div className="col-span-5">Aktivitas Proyek &amp; Unit Properti</div>
+                  <div className="col-span-2 text-right">Nilai</div>
+                  <div className="col-span-2 text-right">Status</div>
                 </div>
                 <div className="divide-y divide-slate-100 text-xs">
                   <div className="grid grid-cols-12 items-center px-3.5 py-2.5">
                     <div className="col-span-3 font-mono-code font-semibold text-emerald-800">
-                      1102.04
+                      SCM-PO04
                     </div>
                     <div className="col-span-5 font-medium text-slate-800">
-                      Kas Bank Syariah — Dana Terikat
+                      Pengadaan Material &amp; GRN Gudang Proyek
                     </div>
                     <div className="col-span-2 text-right font-mono-code font-semibold text-slate-900">
-                      75,0 Jt
+                      320,0 Jt
                     </div>
-                    <div className="col-span-2 text-right font-mono-code text-slate-400">
-                      —
+                    <div className="col-span-2 text-right font-mono-code text-[11px] font-semibold text-emerald-700">
+                      Sesuai RAP
                     </div>
                   </div>
                   <div className="grid grid-cols-12 items-center px-3.5 py-2.5">
-                    <div className="col-span-3 font-mono-code font-semibold text-slate-600">
-                      3102.01
+                    <div className="col-span-3 font-mono-code font-semibold text-sky-800">
+                      AR-TRM03
                     </div>
                     <div className="col-span-5 font-medium text-slate-700">
-                      Aset Neto Dengan Pembatasan
-                    </div>
-                    <div className="col-span-2 text-right font-mono-code text-slate-400">
-                      —
-                    </div>
-                    <div className="col-span-2 text-right font-mono-code font-semibold text-emerald-700">
-                      75,0 Jt
-                    </div>
-                  </div>
-                  <div className="grid grid-cols-12 items-center bg-slate-50/40 px-3.5 py-2.5">
-                    <div className="col-span-3 font-mono-code font-semibold text-sky-800">
-                      1203.01
-                    </div>
-                    <div className="col-span-5 font-medium text-slate-800">
-                      Piutang Akad Murabahah
+                      Tagihan Termin Konstruksi &amp; Booking Unit
                     </div>
                     <div className="col-span-2 text-right font-mono-code font-semibold text-slate-900">
-                      42,0 Jt
+                      485,0 Jt
                     </div>
-                    <div className="col-span-2 text-right font-mono-code text-slate-400">
-                      —
+                    <div className="col-span-2 text-right font-mono-code text-[11px] font-semibold text-sky-800">
+                      Tertagih
+                    </div>
+                  </div>
+                  <div className="grid grid-cols-12 items-center bg-slate-50/40 px-3.5 py-2.5">
+                    <div className="col-span-3 font-mono-code font-semibold text-amber-800">
+                      CRM-UNIT
+                    </div>
+                    <div className="col-span-5 font-medium text-slate-800">
+                      Kontrak Sewa &amp; Tagihan IPL Pasca-Closing
+                    </div>
+                    <div className="col-span-2 text-right font-mono-code font-semibold text-slate-900">
+                      64,5 Jt
+                    </div>
+                    <div className="col-span-2 text-right font-mono-code text-[11px] font-semibold text-emerald-700">
+                      Lancar
                     </div>
                   </div>
                   <div className="grid grid-cols-12 items-center bg-slate-50/40 px-3.5 py-2.5">
                     <div className="col-span-3 font-mono-code font-semibold text-slate-600">
-                      4102.00
+                      GL-HPP01
                     </div>
                     <div className="col-span-5 font-medium text-slate-700">
-                      Margin Murabahah Ditangguhkan
+                      Job Costing HPP Proyek &amp; Payroll Lapangan
                     </div>
-                    <div className="col-span-2 text-right font-mono-code text-slate-400">
-                      —
+                    <div className="col-span-2 text-right font-mono-code font-semibold text-slate-900">
+                      241,8 Jt
                     </div>
-                    <div className="col-span-2 text-right font-mono-code font-semibold text-sky-800">
-                      42,0 Jt
+                    <div className="col-span-2 text-right font-mono-code text-[11px] font-semibold text-slate-700">
+                      Posted
                     </div>
                   </div>
                 </div>
@@ -323,10 +323,10 @@ export function InteractiveCockpit() {
               <div className="flex items-center justify-between rounded-xl bg-[#062820] px-4 py-2.5 text-xs text-emerald-100">
                 <span className="flex items-center gap-2">
                   <FileSpreadsheet className="h-3.5 w-3.5 text-amber-300" />
-                  <span>Proyeksi-ERP: Modul Operasional, Penganggaran &amp; Laporan ISAK 335</span>
+                  <span>Proyeksi-ERP: RAB/RAP, SCM Gudang, CRM Unit &amp; Akuntansi Properti</span>
                 </span>
                 <span className="font-mono-code text-[11px] text-emerald-300">
-                  Audit-Ready
+                  Simple ERP
                 </span>
               </div>
             </div>

@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     template: "%s | AMDIYA (PT Amdiya Digital Indonesia)",
   },
   description:
-    "PT Amdiya Digital Indonesia (AMDIYA) mempertemukan kedalaman Ilmu Akuntansi Syariah dengan rekayasa Sistem Informasi Akuntansi (SIA) & Kecerdasan Buatan (AI) melalui BerkahFin F&B, Proyeksi-ERP, konsultasi tata kelola, dan edukasi digital.",
+    "PT Amdiya Digital Indonesia (AMDIYA) mempertemukan kedalaman Ilmu Akuntansi Syariah dengan rekayasa Sistem Informasi Akuntansi (SIA) & Kecerdasan Buatan (AI) melalui BerkahFin F&B, Proyeksi-ERP (Simple ERP Properti), konsultasi tata kelola, dan edukasi digital.",
   icons: {
     icon: "/favicon.svg",
     apple: "/apple-touch-icon.png",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     siteName: "AMDIYA — PT Amdiya Digital Indonesia",
     title: "AMDIYA — Islamic Accounting, SIA Advisory & Applied AI",
     description:
-      "Ekosistem SaaS Bisnis Kuliner BerkahFin F&B, Proyeksi-ERP, Konsultasi SIA Syariah & ISAK 335, serta Edukasi AI Terapan.",
+      "Ekosistem SaaS Bisnis Kuliner (BerkahFin F&B), Simple ERP Perusahaan Properti (Proyeksi-ERP), Konsultasi SIA Syariah & ISAK 335, serta Edukasi AI Terapan.",
     images: [
       {
         url: "/og-image.png",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "AMDIYA — PT Amdiya Digital Indonesia",
     description:
-      "Amana Digital in Islamic & Syariah Accounting • BerkahFin F&B, Proyeksi-ERP, SIA Advisory & Applied AI.",
+      "Amana Digital in Islamic & Syariah Accounting • BerkahFin F&B, Proyeksi-ERP (Simple ERP Properti), SIA Advisory & Applied AI.",
     images: ["/og-image.png"],
   },
 };

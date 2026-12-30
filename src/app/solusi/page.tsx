@@ -4,7 +4,7 @@ import {
   CheckCircle2,
   ArrowUpRight,
   UtensilsCrossed,
-  Layers,
+  Building2,
   BarChart3,
   ClipboardCheck,
   Workflow,
@@ -12,9 +12,9 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Produk BerkahFin F&B, Proyeksi-ERP & Konsultasi SIA Syariah",
+  title: "Produk BerkahFin F&B, Proyeksi-ERP Properti & Konsultasi SIA Syariah",
   description:
-    "Katalog produk perangkat lunak AMDIYA Systems (BerkahFin F&B, Proyeksi-ERP, Custom SIA & BI) serta layanan konsultasi AMDIYA Standards & Advisory.",
+    "Katalog produk perangkat lunak AMDIYA Systems (BerkahFin F&B untuk bisnis kuliner, Proyeksi-ERP Simple ERP untuk perusahaan properti, serta Custom SIA & BI) dan layanan AMDIYA Standards & Advisory.",
 };
 
 const SAAS_PRODUCTS = [
@@ -35,17 +35,17 @@ const SAAS_PRODUCTS = [
   },
   {
     id: "proyeksi-erp",
-    tag: "Modular ERP, Multi-Fund Accounting & Financial Forecasting",
+    tag: "Simple ERP for Property, Developer & Construction",
     name: "Proyeksi-ERP",
-    domain: "ERP Operasional & Proyeksi Keuangan",
-    icon: Layers,
+    domain: "Simple ERP Perusahaan Properti",
+    icon: Building2,
     summary:
-      "Sistem ERP modular terintegrasi yang menyatukan alur operasional, buku besar berpasangan (double-entry), penganggaran (budgeting), serta proyeksi arus kas bagi UMKM berkembang, koperasi syariah, yayasan pendidikan, dan korporasi.",
+      "Simple ERP terpadu yang dirancang ringkas dan praktis khusus untuk perusahaan properti, developer, dan konstruksi—menyatukan perencanaan RAB/RAP, pengadaan material & gudang proyek, penjualan & CRM unit, hingga Job Costing dan proyeksi arus kas dalam satu sistem.",
     features: [
-      "Integrasi mulus modul pembelian, persediaan, piutang/utang akad syariah, & buku besar utama",
-      "Dukungan akuntansi multi-dana & pelaporan entitas nonlaba sesuai standar terbaru ISAK 335",
-      "Mesin penganggaran & proyeksi keuangan (financial forecasting) untuk perencanaan ekspansi usaha",
-      "Matriks otorisasi pencairan dana berjenjang lengkap dengan arsip bukti digital siap jejak audit",
+      "Perencanaan & Estimator Proyek: studi kelayakan, perhitungan AHSP/QTO, kontrol RAB/RAP, progres harian, QC mutu, hingga serah terima",
+      "Pengadaan & Gudang (SCM): alur terstruktur PR, RFQ, Purchase Order (PO), penerimaan barang (GRN), dan mutasi stok material lapangan",
+      "Pemasaran, Sewa & CRM Unit: pipeline penjualan, komisi keagenan listing, kontrak sewa, hingga pengelolaan pasca-closing (IPL & laporan kondisi unit)",
+      "Akuntansi Proyek, Proyeksi Kas & SDM: Job Costing HPP per proyek, termin piutang klien (AR) & utang vendor (AP), buku besar, proyeksi arus kas, serta absensi & payroll lapangan",
     ],
   },
   {
@@ -55,9 +55,9 @@ const SAAS_PRODUCTS = [
     domain: "Rekayasa Kustom & Analitik AI",
     icon: BarChart3,
     summary:
-      "Pengembangan Sistem Informasi Akuntansi kustom sesuai alur unik organisasi, dilengkapi visualisasi dashboard eksekutif real-time serta otomasi pra-verifikasi dokumen keuangan berbantuan Agen AI.",
+      "Pengembangan Sistem Informasi Akuntansi kustom sesuai alur unik organisasi—baik koperasi syariah, yayasan pendidikan, pesantren, masjid (ISAK 335), maupun korporasi—dilengkapi dashboard eksekutif real-time serta otomasi pra-verifikasi dokumen berbantuan Agen AI.",
     features: [
-      "Perancangan arsitektur aplikasi SIA & Master COA khusus mengikuti proses bisnis organisasi",
+      "Perancangan arsitektur aplikasi SIA & Master COA khusus mengikuti akad syariah, ISAK 335, dan proses bisnis organisasi",
       "Visualisasi KPI keuangan, rasio biaya operasional, & tren pendapatan lintas unit/cabang",
       "Asisten Agen AI (Human-in-the-Loop) untuk pra-pemeriksaan kelengkapan bukti LPJ & faktur",
       "Dokumentasi teknis, pelatihan tim akuntansi, & pendampingan purna-implementasi",
@@ -69,7 +69,7 @@ const ADVISORY_STEPS = [
   {
     step: "01",
     title: "Diagnostik SIA, HPP & Pemetaan Akad",
-    desc: "Evaluasi menyeluruh terhadap alur penerimaan-pengeluaran kas, struktur biaya/HPP, kepatuhan akad muamalah, serta titik rawan pengendalian internal organisasi saat ini.",
+    desc: "Evaluasi menyeluruh terhadap alur penerimaan-pengeluaran kas, struktur biaya/HPP usaha atau proyek, kepatuhan akad muamalah, serta titik rawan pengendalian internal organisasi.",
     icon: ClipboardCheck,
   },
   {
@@ -81,7 +81,7 @@ const ADVISORY_STEPS = [
   {
     step: "03",
     title: "Implementasi Sistem & Pendampingan Audit",
-    desc: "Migrasi saldo awal ke BerkahFin F&B atau Proyeksi-ERP, pelatihan staf keuangan, serta peninjauan berkala hingga laporan keuangan tertib dan siap diaudit.",
+    desc: "Migrasi saldo awal ke BerkahFin F&B, Proyeksi-ERP, atau Custom SIA, pelatihan staf keuangan, serta peninjauan berkala hingga laporan keuangan tertib dan siap diaudit.",
     icon: ShieldCheck,
   },
 ];
@@ -103,11 +103,13 @@ export default function SolusiPage() {
               </span>
             </h1>
             <p className="text-base leading-relaxed text-slate-600 sm:text-lg">
-              Kombinasi produk cloud{" "}
-              <strong className="text-slate-900">BerkahFin F&amp;B</strong>,{" "}
-              <strong className="text-slate-900">Proyeksi-ERP</strong>, &amp; rekayasa
-              SIA dari <strong className="text-slate-900">AMDIYA Systems</strong>{" "}
-              bersama layanan konsultasi tata kelola dari{" "}
+              Kombinasi produk{" "}
+              <strong className="text-slate-900">BerkahFin F&amp;B</strong>{" "}
+              (kuliner),{" "}
+              <strong className="text-slate-900">Proyeksi-ERP</strong> (Simple
+              ERP perusahaan properti), &amp; rekayasa SIA dari{" "}
+              <strong className="text-slate-900">AMDIYA Systems</strong> bersama
+              layanan konsultasi tata kelola dari{" "}
               <strong className="text-slate-900">AMDIYA Standards &amp; Advisory</strong>
               .
             </p>
@@ -124,7 +126,7 @@ export default function SolusiPage() {
                 AMDIYA Systems &bull; KBLI 58290 &amp; 62199
               </span>
               <h2 className="mt-1 text-2xl font-extrabold text-slate-950 sm:text-3xl">
-                Portofolio Perangkat Lunak, Proyeksi-ERP &amp; Custom SIA
+                Portofolio BerkahFin F&amp;B, Proyeksi-ERP &amp; Custom SIA
               </h2>
             </div>
           </div>
@@ -215,8 +217,8 @@ export default function SolusiPage() {
             </h2>
             <p className="text-[15px] leading-relaxed text-slate-600">
               Pendekatan sistematis dalam 3 tahap untuk menertibkan struktur keuangan
-              bisnis F&amp;B, UMKM, koperasi syariah, yayasan pendidikan, pesantren, dan
-              masjid.
+              bisnis F&amp;B, perusahaan properti, UMKM, koperasi syariah, yayasan
+              pendidikan, pesantren, dan masjid.
             </p>
           </div>
 

@@ -43,7 +43,9 @@ const KBLI_LIST = [
 export default function TentangPage() {
   const [nama, setNama] = useState("");
   const [instansi, setInstansi] = useState("");
-  const [topik, setTopik] = useState("Demo BerkahFin F&B / Proyeksi-ERP");
+  const [topik, setTopik] = useState(
+    "Demo BerkahFin F&B (Kuliner) / Proyeksi-ERP (Properti)"
+  );
   const [pesan, setPesan] = useState("");
 
   const handleWhatsAppSubmit = (e: React.FormEvent) => {
@@ -130,9 +132,9 @@ export default function TentangPage() {
               Berlatar belakang akademik Ekonomi Islam (S.E.I.) dan Magister Akuntansi
               (M.Ak.), beliau aktif mengajar, meneliti, serta merancang arsitektur
               Sistem Informasi Akuntansi (SIA) pada berbagai sektor—mulai dari usaha
-              kuliner (F&amp;B), UMKM, koperasi syariah, yayasan pendidikan, hingga
-              masjid (ISAK 335)—sekaligus merintis otomasi Agen AI terapan bagi
-              produktivitas Tridharma dosen.
+              kuliner (F&amp;B), perusahaan properti, UMKM, koperasi syariah, yayasan
+              pendidikan, hingga masjid (ISAK 335)—sekaligus merintis otomasi Agen AI
+              terapan bagi produktivitas Tridharma dosen.
             </p>
           </div>
         </div>
@@ -307,13 +309,13 @@ export default function TentangPage() {
               </div>
               <div>
                 <label className="block text-xs font-bold text-slate-700">
-                  Nama Bisnis F&amp;B / Institusi / Kampus
+                  Nama Bisnis F&amp;B / Perusahaan Properti / Institusi
                 </label>
                 <input
                   type="text"
                   value={instansi}
                   onChange={(e) => setInstansi(e.target.value)}
-                  placeholder="Nama Brand Kuliner / Koperasi / Yayasan / Universitas"
+                  placeholder="Nama Brand Kuliner / Properti / Koperasi / Yayasan / Kampus"
                   className="mt-1.5 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-emerald-700 focus:outline-none"
                 />
               </div>
@@ -328,7 +330,9 @@ export default function TentangPage() {
                 onChange={(e) => setTopik(e.target.value)}
                 className="mt-1.5 w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 focus:border-emerald-700 focus:outline-none"
               >
-                <option>Demo BerkahFin F&amp;B / Proyeksi-ERP</option>
+                <option>Demo BerkahFin F&amp;B (Kuliner) / Proyeksi-ERP (Properti)</option>
+                <option>Demo BerkahFin F&amp;B — POS &amp; Keuangan Bisnis Kuliner</option>
+                <option>Demo Proyeksi-ERP — Simple ERP Perusahaan Properti</option>
                 <option>Pengembangan Custom SIA &amp; Konsultasi COA (ISAK 335 / PSAK)</option>
                 <option>Akses E-Book &amp; Starter Kit Agen AI Dosen/Praktisi</option>
                 <option>Undangan Workshop / Kerja Sama Akademik</option>
