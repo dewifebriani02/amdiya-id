@@ -104,13 +104,15 @@ export default function TentangPage() {
               menuju <em>majma&lsquo; al-baḥrain</em> (pertemuan dua lautan ilmu). Bagi
               kami, dua lautan tersebut adalah{" "}
               <strong>kedalaman Ilmu Akuntansi Syariah</strong> dan{" "}
-              <strong>ketajaman Rekayasa Digital &amp; AI</strong>.
+              <strong>ketajaman Rekayasa Sistem &amp; Kecerdasan Buatan</strong>.
             </p>
             <p className="text-[15px] leading-relaxed text-slate-600">
-              Secara simultan, <strong>AMDIYA</strong> merupakan akronim dari{" "}
-              <em>Amana Digital in Islamic &amp; Syariah Accounting</em> — komitmen
-              bahwa setiap baris kode, bagan akun, dan karya edukasi digital yang
-              dikembangkan senantiasa menjaga amanah pengguna.
+              Semangat tersebut diwujudkan dalam fokus keilmuan dan rekayasa{" "}
+              <strong>AMDIYA</strong> pada{" "}
+              <em>Islamic Accounting Systems &amp; Applied AI</em> — komitmen bahwa
+              setiap baris kode perangkat lunak, arsitektur bagan akun, serta karya
+              edukasi yang kami kembangkan senantiasa menjaga ketelitian ilmiah dan
+              amanah pengguna.
             </p>
           </div>
 

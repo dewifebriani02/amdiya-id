@@ -13,7 +13,7 @@ export function AmdiyaLogo({
   variant = "badge",
   showWordmark = true,
   darkText = true,
-  subtitle = "Islamic Accounting & AI",
+  subtitle = "Islamic Accounting Systems & Applied AI",
   size = 40,
   className = "",
 }: AmdiyaLogoProps) {

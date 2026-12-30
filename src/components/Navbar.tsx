@@ -53,7 +53,7 @@ export function Navbar() {
           <AmdiyaLogo
             variant="badge"
             size={40}
-            subtitle="Islamic Accounting & Applied AI"
+            subtitle="Islamic Accounting Systems & Applied AI"
           />
         </Link>
 

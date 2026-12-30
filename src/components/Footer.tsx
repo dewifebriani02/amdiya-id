@@ -14,7 +14,7 @@ export function Footer() {
               variant="badge"
               darkText={false}
               size={44}
-              subtitle="Amana Digital in Islamic & Syariah Accounting"
+              subtitle="Islamic Accounting Systems & Applied AI"
             />
             <p className="mt-5 max-w-md text-sm leading-relaxed text-slate-300/85">
               Ekosistem rekayasa perangkat lunak keuangan, konsultasi Sistem
@@ -184,8 +184,8 @@ export function Footer() {
             cipta dilindungi undang-undang.
           </p>
           <p className="font-medium text-emerald-300/80">
-            Majma&lsquo; al-Baḥrain (QS. Al-Kahfi: 60) &bull; Islamic Accounting &times;
-            Digital AI
+            Majma&lsquo; al-Baḥrain (QS. Al-Kahfi: 60) &bull; Islamic Accounting
+            Systems &amp; Applied AI
           </p>
         </div>
       </div>

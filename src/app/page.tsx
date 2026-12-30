@@ -36,7 +36,7 @@ export default function HomePage() {
             <div className="space-y-6 lg:col-span-6">
               <div className="inline-flex items-center gap-2 rounded-full border border-emerald-800/15 bg-white/90 px-3.5 py-1.5 text-xs font-semibold text-[#062820] shadow-2xs">
                 <span className="h-2 w-2 rounded-full bg-emerald-500" />
-                <span>Ekosistem Akuntansi Syariah, SIA &amp; Applied AI</span>
+                <span>Islamic Accounting Systems &amp; Applied AI</span>
               </div>
 
               <h1 className="text-4xl leading-[1.12] font-extrabold tracking-tight text-slate-950 sm:text-5xl lg:text-[52px]">
@@ -425,9 +425,9 @@ export default function HomePage() {
                 Lautan Kedua: Rekayasa Sistem &amp; AI
               </h3>
               <p className="mt-2 text-sm leading-relaxed text-slate-300/85">
-                Arsitektur cloud modern, otomasi pengendalian internal berbantuan Agen
-                Kecerdasan Buatan, serta analitik data yang mengubah angka menjadi
-                keputusan strategis.
+                Arsitektur sistem informasi akuntansi modern, otomasi pengendalian
+                internal berbantuan Agen Kecerdasan Buatan, serta analitik data yang
+                mengubah angka menjadi keputusan strategis.
               </p>
             </div>
 
@@ -439,11 +439,12 @@ export default function HomePage() {
                 Tekad Amḍiya (أَمْضِيَ)
               </h3>
               <p className="mt-2 text-sm leading-relaxed text-slate-300/85">
-                Ketekunan riset dan rekayasa berkelanjutan sekaligus akronim{" "}
+                Ketekunan riset dan inovasi tanpa henti untuk memadukan kedua lautan
+                ilmu tersebut ke dalam{" "}
                 <strong className="text-amber-200">
-                  Amana Digital in Islamic &amp; Syariah Accounting
-                </strong>
-                .
+                  Islamic Accounting Systems &amp; Applied AI
+                </strong>{" "}
+                yang amanah dan aplikatif.
               </p>
             </div>
           </div>

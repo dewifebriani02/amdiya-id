@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://amdiya.id"),
   title: {
     default:
-      "AMDIYA — Ekosistem Perangkat Lunak Keuangan Syariah, Advisory SIA & AI Terapan",
+      "AMDIYA — Islamic Accounting Systems & Applied AI (PT Amdiya Digital Indonesia)",
     template: "%s | AMDIYA (PT Amdiya Digital Indonesia)",
   },
   description:
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     locale: "id_ID",
     url: "https://amdiya.id",
     siteName: "AMDIYA — PT Amdiya Digital Indonesia",
-    title: "AMDIYA — Islamic Accounting, SIA Advisory & Applied AI",
+    title: "AMDIYA — Islamic Accounting Systems & Applied AI",
     description:
       "Ekosistem SaaS Bisnis Kuliner (BerkahFin F&B), Simple ERP Perusahaan Properti (Proyeksi-ERP), Konsultasi SIA Syariah & ISAK 335, serta Edukasi AI Terapan.",
     images: [
@@ -29,15 +29,15 @@ export const metadata: Metadata = {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "AMDIYA — PT Amdiya Digital Indonesia",
+        alt: "AMDIYA — Islamic Accounting Systems & Applied AI",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "AMDIYA — PT Amdiya Digital Indonesia",
+    title: "AMDIYA — Islamic Accounting Systems & Applied AI",
     description:
-      "Amana Digital in Islamic & Syariah Accounting • BerkahFin F&B, Proyeksi-ERP (Simple ERP Properti), SIA Advisory & Applied AI.",
+      "Islamic Accounting Systems & Applied AI • BerkahFin F&B, Proyeksi-ERP (Simple ERP Properti), SIA Advisory & Academy.",
     images: ["/og-image.png"],
   },
 };
