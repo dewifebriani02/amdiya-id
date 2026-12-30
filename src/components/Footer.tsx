@@ -49,12 +49,15 @@ export function Footer() {
               </h3>
               <ul className="mt-4 space-y-3 text-sm">
                 <li>
-                  <Link
-                    href="/solusi/#systems"
-                    className="transition-colors hover:text-white"
+                  <a
+                    href="https://lms.amdiya.id"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 font-semibold text-amber-300 transition-colors hover:text-amber-200"
                   >
-                    AMDIYA Systems
-                  </Link>
+                    <span>LMS AMDIYA Academy</span>
+                    <ArrowUpRight className="h-3.5 w-3.5" />
+                  </a>
                 </li>
                 <li>
                   <Link
@@ -85,7 +88,7 @@ export function Footer() {
                     href="/publikasi/"
                     className="transition-colors hover:text-white"
                   >
-                    AMDIYA Academy &amp; E-Book
+                    E-Book &amp; Starter Kit AI
                   </Link>
                 </li>
               </ul>

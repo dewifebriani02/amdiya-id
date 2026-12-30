@@ -1,13 +1,20 @@
 import React from "react";
 import type { Metadata } from "next";
-import { Sparkles, CheckCircle2, ArrowUpRight, GraduationCap } from "lucide-react";
+import { Sparkles, CheckCircle2, ArrowUpRight, GraduationCap, Terminal } from "lucide-react";
 import { DIGITAL_PRODUCTS } from "@/data/articles";
 
 export const metadata: Metadata = {
-  title: "AMDIYA Academy — E-Book Terapan, Starter Kit Agen AI & Toolkit SIA",
+  title: "AMDIYA Academy — LMS Interaktif, E-Book Terapan & Starter Kit Agen AI",
   description:
-    "Katalog produk edukasi digital dan pelatihan terapan AMDIYA Academy: E-Book & Starter Kit Agen AI Dosen/Praktisi, Otomasi Video Pembelajaran, dan Toolkit SIA.",
+    "Learning Management System (lms.amdiya.id), E-Book & Starter Kit Agen AI Dosen/Praktisi, Otomasi Video Pembelajaran, dan Toolkit SIA dari AMDIYA Academy.",
 };
+
+const LMS_FEATURES = [
+  "3 Kurikulum Lengkap (48 Pertemuan): Sistem Informasi Akuntansi (SIA), Applied Data Analytics (ADA), & Business Intelligence & Visualization (BIV)",
+  "In-Browser Lab Sandbox (SQL, Python/Pandas, Power BI Star Schema) & Repositori Dataset Riset Keuangan Syariah",
+  "Evaluasi Gamifikasi Interaktif, Kuis HOTS, Simulasi Ujian Lisan, & Ruang Ujian Akhir Terkunci",
+  "AMDIYA AI Academic Companion & Buku Nilai Analitik Dosen Terintegrasi",
+];
 
 export default function PublikasiPage() {
   return (
@@ -19,15 +26,15 @@ export default function PublikasiPage() {
               Pilar 3 &bull; AMDIYA Academy (KBLI 58110 &bull; 63900)
             </span>
             <h1 className="text-3xl leading-tight font-extrabold tracking-tight text-slate-950 sm:text-5xl">
-              E-Book Terapan, Starter Kit Agen AI, &amp;{" "}
+              LMS Interaktif, E-Book Terapan, &amp;{" "}
               <span className="font-editorial font-normal text-[#095c47] italic">
-                Toolkit Praktikum SIA.
+                Starter Kit Agen AI.
               </span>
             </h1>
             <p className="text-base leading-relaxed text-slate-600 sm:text-lg">
-              Instrumen digital praktis siap pakai untuk mempercepat produktivitas
-              Tridharma dosen, produksi media ajar, serta penguatan tata kelola
-              keuangan lembaga dan usaha.
+              Platform Learning Management System (<strong className="font-semibold text-slate-900">lms.amdiya.id</strong>)
+              serta instrumen digital praktis untuk mempercepat pembelajaran SIA
+              Syariah, analitika data, dan produktivitas Tridharma dosen.
             </p>
           </div>
         </div>
@@ -36,6 +43,64 @@ export default function PublikasiPage() {
       {/* Catalog List */}
       <section className="py-18 sm:py-24">
         <div className="mx-auto max-w-7xl space-y-8 px-4 sm:px-6 lg:px-8">
+          {/* Flagship AMDIYA Academy LMS Banner */}
+          <article className="rounded-3xl border border-emerald-900/15 bg-linear-to-br from-[#062820] via-[#09342a] to-[#0c3554] p-7 text-white shadow-lg sm:p-10">
+            <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-center">
+              <div className="space-y-4 lg:col-span-7">
+                <div className="inline-flex items-center gap-2 rounded-full border border-emerald-400/30 bg-emerald-400/10 px-3.5 py-1 text-xs font-bold text-emerald-200">
+                  <Terminal className="h-3.5 w-3.5 text-amber-300" />
+                  <span>Live Platform &bull; lms.amdiya.id</span>
+                </div>
+                <h2 className="text-2xl leading-snug font-extrabold text-white sm:text-3xl">
+                  AMDIYA Academy LMS — Portal Pembelajaran Interaktif SIA, Analitika Data &amp; Business Intelligence
+                </h2>
+                <p className="text-[15px] leading-relaxed text-emerald-50/85">
+                  Learning Management System resmi PT Amdiya Digital Indonesia yang
+                  menggabungkan slide teori interaktif, praktikum langsung di peramban,
+                  evaluasi gamifikasi, asisten tutor AI, dan pemantauan capaian mahasiswa
+                  secara real-time.
+                </p>
+                <div className="flex flex-wrap items-center gap-3 pt-2">
+                  <a
+                    href="https://lms.amdiya.id"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 rounded-full bg-amber-400 px-6 py-3 text-sm font-extrabold text-slate-950 shadow-md transition hover:bg-amber-300"
+                  >
+                    <span>Masuk ke Portal LMS (lms.amdiya.id)</span>
+                    <ArrowUpRight className="h-4 w-4" />
+                  </a>
+                  <a
+                    href="https://lms.amdiya.id/academy"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-5 py-3 text-sm font-semibold text-white transition hover:bg-white/15"
+                  >
+                    <span>Pratinjau Katalog 48 Pertemuan</span>
+                    <ArrowUpRight className="h-4 w-4 text-emerald-300" />
+                  </a>
+                </div>
+              </div>
+
+              <div className="rounded-2xl border border-white/15 bg-black/25 p-6 backdrop-blur-xs lg:col-span-5">
+                <div className="text-xs font-bold tracking-wider text-amber-300 uppercase">
+                  Kapabilitas Utama LMS AMDIYA
+                </div>
+                <ul className="mt-4 space-y-3">
+                  {LMS_FEATURES.map((feat) => (
+                    <li
+                      key={feat}
+                      className="flex items-start gap-2.5 text-sm leading-relaxed text-emerald-50/95"
+                    >
+                      <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-emerald-400" />
+                      <span>{feat}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          </article>
+
           {DIGITAL_PRODUCTS.map((pub) => (
             <article
               key={pub.id}

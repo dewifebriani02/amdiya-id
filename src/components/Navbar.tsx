@@ -3,7 +3,7 @@
 import React, { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Menu, X, ArrowUpRight, ShieldCheck } from "lucide-react";
+import { Menu, X, ArrowUpRight, ShieldCheck, GraduationCap } from "lucide-react";
 import { AmdiyaLogo } from "./AmdiyaLogo";
 
 const NAV_LINKS = [
@@ -35,6 +35,16 @@ export function Navbar() {
             </span>
           </div>
           <div className="hidden items-center gap-4 text-emerald-200/80 md:flex">
+            <a
+              href="https://lms.amdiya.id"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1 font-semibold text-amber-300 transition-colors hover:text-amber-200"
+            >
+              <span>LMS: lms.amdiya.id</span>
+              <ArrowUpRight className="h-3 w-3" />
+            </a>
+            <span className="text-emerald-700">|</span>
             <span className="font-mono-code text-[11px]">NIB: 2912260089617</span>
             <span className="text-emerald-700">|</span>
             <a
@@ -78,13 +88,17 @@ export function Navbar() {
         </nav>
 
         {/* Desktop Actions */}
-        <div className="hidden items-center gap-3 lg:flex">
-          <Link
-            href="/solusi/#berkahfin"
-            className="rounded-full border border-slate-200 bg-white px-4 py-2 text-[13px] font-semibold text-slate-700 shadow-2xs transition-all hover:border-slate-300 hover:bg-slate-50"
+        <div className="hidden items-center gap-2.5 lg:flex">
+          <a
+            href="https://lms.amdiya.id"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50/70 px-4 py-2 text-[13px] font-semibold text-[#062820] shadow-2xs transition-all hover:border-emerald-300 hover:bg-emerald-100/70"
           >
-            BerkahFin F&amp;B
-          </Link>
+            <GraduationCap className="h-3.5 w-3.5 text-emerald-700" />
+            <span>LMS Academy</span>
+            <ArrowUpRight className="h-3.5 w-3.5 text-emerald-700" />
+          </a>
           <a
             href="https://wa.me/628567712914?text=Assalamu%27alaikum%20Tim%20AMDIYA%2C%20saya%20ingin%20berkonsultasi%20mengenai%20layanan%20dan%20solusi%20AMDIYA."
             target="_blank"
@@ -130,6 +144,16 @@ export function Navbar() {
             })}
           </div>
           <div className="mt-4 flex flex-col gap-2.5 border-t border-slate-100 pt-4">
+            <a
+              href="https://lms.amdiya.id"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center justify-center gap-2 rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm font-bold text-[#062820]"
+            >
+              <GraduationCap className="h-4 w-4 text-emerald-700" />
+              <span>Buka LMS Academy (lms.amdiya.id)</span>
+              <ArrowUpRight className="h-4 w-4 text-emerald-700" />
+            </a>
             <a
               href="https://wa.me/628567712914"
               target="_blank"
