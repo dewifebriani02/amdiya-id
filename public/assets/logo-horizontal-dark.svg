@@ -1,33 +1,42 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 140" width="2160" height="560" fill="none">
-  <rect width="540" height="140" rx="24" fill="#061D18"/>
+  <rect width="540" height="140" rx="24" fill="#041D17"/>
   <defs>
-    <linearGradient id="bg1D" x1="16" y1="14" x2="124" y2="126" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0B3B2F"/>
-      <stop offset="100%" stop-color="#0F4368"/>
+    <linearGradient id="bg5D" x1="10" y1="8" x2="110" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#031813"/>
+      <stop offset="100%" stop-color="#07271F"/>
     </linearGradient>
-    <linearGradient id="em1D" x1="34" y1="106" x2="72" y2="30" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#10B981"/>
-      <stop offset="100%" stop-color="#6EE7B7"/>
-    </linearGradient>
-    <linearGradient id="sa1D" x1="106" y1="106" x2="68" y2="30" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#2563EB"/>
-      <stop offset="100%" stop-color="#7DD3FC"/>
-    </linearGradient>
-    <linearGradient id="gd1D" x1="58" y1="60" x2="82" y2="84" gradientUnits="userSpaceOnUse">
+    <linearGradient id="rim5D" x1="8" y1="8" x2="112" y2="112" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="50%" stop-color="#34D399"/>
       <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="em5D" x1="24" y1="94" x2="60" y2="19" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="50%" stop-color="#A7F3D0"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="sa5D" x1="96" y1="94" x2="60" y2="19" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#BAE6FD"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="gd5D" x1="48" y1="50" x2="72" y2="74" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FEF08A"/>
+      <stop offset="50%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#D97706"/>
     </linearGradient>
   </defs>
   <g transform="translate(10,10)">
-    <rect x="6" y="6" width="108" height="108" rx="28" fill="url(#bg1D)" stroke="#34D399" stroke-opacity="0.28" stroke-width="1.5"/>
-    <path d="M25 93C31 76 43 46 55.5 23.5C57.3 20.3 60 19.5 60 19.5C60 19.5 61.2 26.5 57.5 34.5C49.5 51.5 41.5 72 37.5 93H25Z" fill="url(#em1D)"/>
-    <path d="M95 93C89 76 77 46 64.5 23.5C62.7 20.3 60 19.5 60 19.5C60 19.5 58.8 26.5 62.5 34.5C70.5 51.5 78.5 72 82.5 93H95Z" fill="url(#sa1D)"/>
-    <path d="M29 74C41 64.5 50 63 60 63C70 63 79 64.5 91 74" stroke="url(#em1D)" stroke-width="5.5" stroke-linecap="round"/>
-    <path d="M35 80.5C45 73 52 71.5 60 71.5C68 71.5 75 73 85 80.5" stroke="url(#sa1D)" stroke-width="3.5" stroke-linecap="round" opacity="0.88"/>
+    <rect x="6" y="6" width="108" height="108" rx="28" fill="url(#bg5D)"/>
+    <rect x="7.5" y="7.5" width="105" height="105" rx="26.5" stroke="url(#rim5D)" stroke-width="3.2"/>
+    <path d="M25 93C31 76 43 46 55.5 23.5C57.3 20.3 60 19.5 60 19.5C60 19.5 61.2 26.5 57.5 34.5C49.5 51.5 41.5 72 37.5 93H25Z" fill="url(#em5D)"/>
+    <path d="M95 93C89 76 77 46 64.5 23.5C62.7 20.3 60 19.5 60 19.5C60 19.5 58.8 26.5 62.5 34.5C70.5 51.5 78.5 72 82.5 93H95Z" fill="url(#sa5D)"/>
+    <path d="M29 74C41 64.5 50 63 60 63C70 63 79 64.5 91 74" stroke="url(#em5D)" stroke-width="5.8" stroke-linecap="round"/>
+    <path d="M35 80.5C45 73 52 71.5 60 71.5C68 71.5 75 73 85 80.5" stroke="url(#sa5D)" stroke-width="3.8" stroke-linecap="round" opacity="0.92"/>
     <g transform="translate(60,63)">
-      <rect x="-7.5" y="-7.5" width="15" height="15" rx="2" fill="url(#gd1D)"/>
-      <rect x="-7.5" y="-7.5" width="15" height="15" rx="2" transform="rotate(45)" fill="url(#gd1D)"/>
-      <circle cx="0" cy="0" r="3.2" fill="#061D18"/>
+      <rect x="-7.8" y="-7.8" width="15.6" height="15.6" rx="2" fill="url(#gd5D)"/>
+      <rect x="-7.8" y="-7.8" width="15.6" height="15.6" rx="2" transform="rotate(45)" fill="url(#gd5D)"/>
+      <circle cx="0" cy="0" r="3.2" fill="#031813"/>
     </g>
   </g>
   <text x="150" y="72" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="4.5" fill="#F8FAFC">AMDIYA</text>

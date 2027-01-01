@@ -40,33 +40,44 @@ export function AmdiyaLogo({
               y2="112"
               gradientUnits="userSpaceOnUse"
             >
-              <stop offset="0%" stopColor="#062820" />
-              <stop offset="55%" stopColor="#0A362E" />
-              <stop offset="100%" stopColor="#0C3554" />
+              <stop offset="0%" stopColor="#031813" />
+              <stop offset="100%" stopColor="#07271F" />
+            </linearGradient>
+            <linearGradient
+              id={`rim_${uid}`}
+              x1="8"
+              y1="8"
+              x2="112"
+              y2="112"
+              gradientUnits="userSpaceOnUse"
+            >
+              <stop offset="0%" stopColor="#FDE68A" />
+              <stop offset="50%" stopColor="#34D399" />
+              <stop offset="100%" stopColor="#F59E0B" />
             </linearGradient>
             <linearGradient
               id={`em_${uid}`}
               x1="24"
-              y1="96"
-              x2="62"
-              y2="20"
+              y1="94"
+              x2="60"
+              y2="19"
               gradientUnits="userSpaceOnUse"
             >
-              <stop offset="0%" stopColor="#059669" />
-              <stop offset="55%" stopColor="#10B981" />
-              <stop offset="100%" stopColor="#6EE7B7" />
+              <stop offset="0%" stopColor="#34D399" />
+              <stop offset="50%" stopColor="#A7F3D0" />
+              <stop offset="100%" stopColor="#FFFFFF" />
             </linearGradient>
             <linearGradient
               id={`sa_${uid}`}
               x1="96"
-              y1="96"
-              x2="58"
-              y2="20"
+              y1="94"
+              x2="60"
+              y2="19"
               gradientUnits="userSpaceOnUse"
             >
-              <stop offset="0%" stopColor="#1D4ED8" />
-              <stop offset="55%" stopColor="#0284C7" />
-              <stop offset="100%" stopColor="#7DD3FC" />
+              <stop offset="0%" stopColor="#38BDF8" />
+              <stop offset="50%" stopColor="#BAE6FD" />
+              <stop offset="100%" stopColor="#FFFFFF" />
             </linearGradient>
             <linearGradient
               id={`gd_${uid}`}
@@ -76,8 +87,8 @@ export function AmdiyaLogo({
               y2="74"
               gradientUnits="userSpaceOnUse"
             >
-              <stop offset="0%" stopColor="#FDE68A" />
-              <stop offset="50%" stopColor="#F59E0B" />
+              <stop offset="0%" stopColor="#FEF08A" />
+              <stop offset="50%" stopColor="#FBBF24" />
               <stop offset="100%" stopColor="#D97706" />
             </linearGradient>
           </defs>
@@ -88,9 +99,8 @@ export function AmdiyaLogo({
             width="105"
             height="105"
             rx="26.5"
-            stroke="#34D399"
-            strokeOpacity="0.24"
-            strokeWidth="1.5"
+            stroke={`url(#rim_${uid})`}
+            strokeWidth="3.2"
           />
           <path
             d="M25 93C31 76 43 46 55.5 23.5C57.3 20.3 60 19.5 60 19.5C60 19.5 61.2 26.5 57.5 34.5C49.5 51.5 41.5 72 37.5 93H25Z"
@@ -103,28 +113,28 @@ export function AmdiyaLogo({
           <path
             d="M29 74C41 64.5 50 63 60 63C70 63 79 64.5 91 74"
             stroke={`url(#em_${uid})`}
-            strokeWidth="5.5"
+            strokeWidth="5.8"
             strokeLinecap="round"
           />
           <path
             d="M35 80.5C45 73 52 71.5 60 71.5C68 71.5 75 73 85 80.5"
             stroke={`url(#sa_${uid})`}
-            strokeWidth="3.5"
+            strokeWidth="3.8"
             strokeLinecap="round"
-            opacity="0.86"
+            opacity="0.92"
           />
           <g transform="translate(60,63)">
-            <rect x="-7.5" y="-7.5" width="15" height="15" rx="2" fill={`url(#gd_${uid})`} />
+            <rect x="-7.8" y="-7.8" width="15.6" height="15.6" rx="2" fill={`url(#gd_${uid})`} />
             <rect
-              x="-7.5"
-              y="-7.5"
-              width="15"
-              height="15"
+              x="-7.8"
+              y="-7.8"
+              width="15.6"
+              height="15.6"
               rx="2"
               transform="rotate(45)"
               fill={`url(#gd_${uid})`}
             />
-            <circle cx="0" cy="0" r="3.2" fill="#062820" />
+            <circle cx="0" cy="0" r="3.2" fill="#031813" />
           </g>
         </svg>
       ) : (
